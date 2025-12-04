@@ -1,0 +1,7 @@
+[package]
+name = "cargo_custom_tokio_package"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = "1.0"
